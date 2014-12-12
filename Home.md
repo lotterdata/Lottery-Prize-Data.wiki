@@ -30,3 +30,10 @@ tx_5of37.csv covers Texas's Cash 5 game from 2012/01/01 to 2014/11/22.
 During this period the winning numbers were chosen from the integers 1 to 37.
 prize_3 is the prize for matching 3 numbers.
 prize_4 is the prize for matching 4 numbers.
+
+tn_5of35_1of5.csv covers Tennessee Cash from 2010/10/04 to 2014/12/05.
+During this period 5 winning numbers were chosen from the integers 1 to 35, plus an additional number from 1 to 5.
+prize_4_1 is the prize for matching 4 plus the bonus number.
+prize_4_0 is the prize for matching 4 but not the bonus number.
+prize_3_1 is the prize for matching 3 plus the bonus number.
+prize_3_0 is the prize for matching 3 but not the bonus number.
