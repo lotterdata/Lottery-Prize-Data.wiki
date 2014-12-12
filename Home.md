@@ -23,3 +23,8 @@ pa_5of43.csv covers Pennsylvania's Cash 5 game from 2012/01/01 to 2014/11/23.
 During this period the winning numbers were chosen from the integers 1 to 43.
 prize_3 is the prize for matching 3 numbers.
 prize_4 is the prize for matching 4 numbers.
+
+tx_5of37.csv covers Texas's Cash 5 game from 2012/01/01 to 2014/11/22.
+During this period the winning numbers were chosen from the integers 1 to 37.
+prize_3 is the prize for matching 3 numbers.
+prize_4 is the prize for matching 4 numbers.
