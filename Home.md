@@ -1,6 +1,6 @@
 Welcome to the Lottery-Prize-Data wiki! 
 
-Lottery players tend to select the numbers they play in non-random ways. For example, they choose family birthdays, make patterns on the play slip number grid, choose 7 disproportionately. Unfortunately, data on players' selections are not generally available. However, we can get some insight by looking at the prize amounts from parimutuel lotteries: when the lottery draws popular numbers the prize amount are small because many people have entered the drawing with those numbers. This repository provides data for modeling prizes as a function of the selected numbers
+Lottery players tend to select the numbers they play in non-random ways. For example, they choose family birthdays, make patterns on the play slip number grid, and choose 7 disproportionately. Unfortunately, data on players' selections are not generally available. However, we can get some insight by looking at the prize amounts from parimutuel lotteries: when the lottery draws popular numbers the prize amount are small because many people have entered the drawing with those numbers. This repository provides data for modeling prizes as a function of the selected numbers
 
 Each data file is in csv format.
 The title gives the jurisdiction and the game parameters.
