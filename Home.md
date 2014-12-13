@@ -4,4 +4,6 @@ Lottery players tend to select the numbers they play in non-random ways. For exa
 
 WARNING: Some of these data sets exhibit anomalies resulting from idiosyncratic game rules, as well as changes to these rules. Be sure to do some exploratory data analysis before jumping into your modeling.
 
+We intentionally excluded data on top prizes (too noisy) and churn prizes (too little variation).
+
 
