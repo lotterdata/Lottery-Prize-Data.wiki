@@ -1,6 +1,8 @@
 Welcome to the Lottery-Prize-Data wiki! 
 
-Lottery players tend to select the numbers they play in non-random ways. For example, they choose family birthdays, make patterns on the play slip number grid, and choose 7 disproportionately. Unfortunately, data on players' selections are not generally available. However, we can get some insight by looking at the prize amounts from parimutuel lotteries: when the lottery draws popular numbers the prize amount are small because many people have entered the drawing with those numbers. This repository provides data for modeling prizes as a function of the selected numbers
+Lottery players tend to select the numbers they play in non-random ways. For example, they choose family birthdays, make patterns on the play slip number grid, and choose 7 disproportionately. Unfortunately, data on players' selections are not generally available. However, we can get some insight by looking at the prize amounts from parimutuel lotteries, because when the lottery draws popular numbers the prize amount are small since many people have entered the drawing with those numbers. This repository provides data for modeling prizes as a function of the selected numbers.
+
+WARNING: Some of these data sets exhibit anomalies resulting from idiosyncratic game rules, as well as changes to these rules. Be sure to do some exploratory data analysis before jumping into your modeling.
 
 Each data file is in csv format.
 The title gives the jurisdiction and the game parameters.
@@ -30,7 +32,6 @@ tx_5of37.csv covers Texas's Cash 5 game from 2012/01/01 to 2014/11/22.
 During this period the winning numbers were chosen from the integers 1 to 37.
 prize_3 is the prize for matching 3 numbers.
 prize_4 is the prize for matching 4 numbers.
-Note that the prize_4 values are in two clusters. This is because whenever there is no winner matching all 5 numbers, the money allocated for the top prize is added to the pool for matching 4 numbers.
 
 tn_5of35_1of5.csv covers Tennessee Cash from 2010/10/04 to 2014/12/05.
 During this period 5 winning numbers were chosen from the integers 1 to 35, plus an additional number from 1 to 5.
